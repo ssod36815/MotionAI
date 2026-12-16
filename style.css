@@ -1,0 +1,179 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: linear-gradient(135deg, #090b12, #21183c);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  border-bottom: 1px solid #ffffff22;
+}
+
+.topbar h2 {
+  color: #ad94ff;
+}
+
+.topbar span {
+  font-size: 12px;
+  color: #bbaaff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.intro {
+  text-align: center;
+  padding: 65px 0 35px;
+}
+
+.intro h1 {
+  font-size: 50px;
+}
+
+.intro h1 span {
+  color: #ad94ff;
+}
+
+.intro p {
+  color: #aaa;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.panel {
+  background: #191a28;
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid #ffffff22;
+}
+
+.panel h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.upload-area {
+  min-height: 200px;
+  border: 2px dashed #9475f6;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  color: #c4b5ff;
+}
+
+.preview-box {
+  position: relative;
+  height: 200px;
+  margin-top: 15px;
+  background: #080910;
+}
+
+.preview-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.preview-box button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 90px;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #0c0e17;
+  color: white;
+  border: 1px solid #555;
+}
+
+.generate-button,
+button {
+  cursor: pointer;
+}
+
+#generateButton {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  background: #8b6df0;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.video-stage {
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #10121c;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#downloadButton {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 18px;
+  background: #8b6df0;
+  color: white;
+  text-decoration: none;
+  border-radius: 9px;
+}
+
+.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.hidden {
+  display: none;
+}
+
+#status {
+  color: #bbaaff;
+  font-size: 13px;
+}
+
+@media(max-width: 750px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .intro h1 {
+    font-size: 36px;
+  }
+}
